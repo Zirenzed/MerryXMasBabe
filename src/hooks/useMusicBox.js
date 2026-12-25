@@ -19,12 +19,19 @@ const TUNE = [
 
 const BPM = 96;
 
+// Put your own song at public/music/christmas.mp3 (see README).
+// If that file is missing, the built-in music box tune plays instead.
+const FILE_URL = `${import.meta.env.BASE_URL}music/christmas.mp3`;
+const FILE_VOLUME = 0.5;
+
 export function useMusicBox() {
   const [playing, setPlaying] = useState(false);
   const ctxRef = useRef(null);
   const gainRef = useRef(null);
   const timerRef = useRef(null);
   const stepRef = useRef(0);
+  const audioRef = useRef(null);
+  const fileOkRef = useRef(null); // null = unknown, true/false after first try
 
   const stopTimer = () => {
     if (timerRef.current) {
@@ -67,7 +74,7 @@ export function useMusicBox() {
     timerRef.current = setTimeout(tick, secs * 1000);
   }, [playNote]);
 
-  const start = useCallback(async () => {
+  const startSynth = useCallback(async () => {
     if (!ctxRef.current) {
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
@@ -82,7 +89,30 @@ export function useMusicBox() {
     setPlaying(true);
   }, [tick]);
 
+  const start = useCallback(async () => {
+    if (fileOkRef.current !== false) {
+      if (!audioRef.current) {
+        const a = new Audio(FILE_URL);
+        a.loop = true;
+        a.volume = FILE_VOLUME;
+        audioRef.current = a;
+      }
+      try {
+        await audioRef.current.play();
+        fileOkRef.current = true;
+        setPlaying(true);
+        return;
+      } catch (e) {
+        if (e && e.name === "NotAllowedError") return;
+        fileOkRef.current = false; // no usable file → music box
+        audioRef.current = null;
+      }
+    }
+    await startSynth();
+  }, [startSynth]);
+
   const stop = useCallback(() => {
+    if (audioRef.current) audioRef.current.pause();
     stopTimer();
     if (ctxRef.current && ctxRef.current.state === "running") ctxRef.current.suspend();
     setPlaying(false);
@@ -92,6 +122,7 @@ export function useMusicBox() {
 
   useEffect(() => () => {
     stopTimer();
+    if (audioRef.current) audioRef.current.pause();
     if (ctxRef.current) ctxRef.current.close();
   }, []);
 
