@@ -15,28 +15,28 @@ export const chapters = [
   {
     kicker: "A Little Christmas Story",
     title: "Our Little Christmas",
-    subtitle: "A little Christmas story, made just for you.",
+    subtitle: "A little Christmas story, made just for Babe.",
     button: "Open My Christmas Story",
-    puppy: "สวัสดีเบ๊บ! ฉันจะพาไปเดินดูเรื่องราวคืนนี้นะ 🐾"
+    puppy: "Merry Christmas ครับน้องเบ๊บ!!! พี่จะพาไปเดินดูเรื่องราวที่จะเกิดขึ้นวันนี้นะ 🐾"
   },
   {
     kicker: "A Little Walk in Winter",
     title: "A Little Walk in Winter",
-    subtitle: "คืนนี้หิมะตกเบา ๆ ไปเดินเล่นกันนะ — แตะดวงดาวที่ส่องแสงดูสิ",
+    subtitle: "คืนนี้มีหิมะตกเบา ๆ แหละ ไปเดินเล่นด้วยกันนะ — แตะดวงดาวที่ส่องแสงดูสิครับ",
     button: "Walk On",
     puppy: "ดาวดวงนั้นกำลังกระพริบเรียกอยู่นะ ✨"
   },
   {
     kicker: "A Letter for You",
     title: "A Letter for You",
-    subtitle: "มีบางอย่างที่อยากเขียนถึงเบ๊บ...",
+    subtitle: "มีบางอย่างที่พี่อยากเขียนถึงเบ๊บ...",
     button: "Next Chapter",
-    puppy: "จดหมายนี้เขียนด้วยใจเลยนะ 💌"
+    puppy: "จดหมายนี้เขียนจากใจเลยนะ 💌"
   },
   {
     kicker: "Little Things I Love",
     title: "Little Things I Love",
-    subtitle: "เรื่องเล็ก ๆ ของเบ๊บที่ผมชอบ — แตะลูกบอลบนต้นไม้ดูนะ",
+    subtitle: "เรื่องเล็ก ๆ ของเบ๊บที่พี่ชอบ — แตะลูกบอลบนต้นไม้ดูนะ",
     button: "Next Chapter",
     puppy: "ลูกบอลนี้มีของข้างในด้วยล่ะ 🎄"
   },
@@ -66,10 +66,10 @@ export const chapters = [
 
 // Chapter 2 — glowing stars scattered over the winter village
 export const stars = [
-  { x: 18, y: 18, title: "Tonight", text: "Merry Christmas, เบ๊บ — ขอบคุณที่เปิดมาอ่านนะ" },
-  { x: 52, y: 10, title: "ดาวดวงเล็ก", text: "ผมดีใจที่มีเบ๊บอยู่ในเรื่องราวปีนี้" },
-  { x: 80, y: 24, title: "A quiet wish", text: "Hope your Christmas feels slow, soft and warm." },
-  { x: 34, y: 34, title: "ระหว่างทาง", text: "ถ้าเดินด้วยกัน อากาศหนาวแค่ไหนก็ไม่เป็นไร" }
+  { x: 18, y: 18, title: "Tonight", text: "Merry Christmas ครับน้องเบ๊บ" },
+  { x: 52, y: 10, title: "ดาวดวงเล็ก", text: "พี่ดีใจที่มีเบ๊บอยู่ใน Christmas ปีนี้นะครับ" },
+  { x: 80, y: 24, title: "A quiet wish", text: "ขอให้ Christmas ของเบ๊บปีนี้เป็นปีที่ดีนะครับ" },
+  { x: 34, y: 34, title: "ระหว่างทาง", text: "ระหว่างทางเดินอาจจะขรุขระไปบ้าง ขอบคุณเบ๊บมากนะครับที่ยังอยู่ตรงนี้กับพี่" }
 ];
 
 // Chapter 3 — the letter
@@ -78,11 +78,11 @@ export const letter = {
   closedHint: "แตะเพื่อเปิดจดหมาย",
   greeting: "To my Babe,",
   paragraphs: [
-    "Merry Christmas, เบ๊บ ❤️",
-    "ปีนี้ผมอยากทำอะไรเล็ก ๆ ให้เบ๊บสักอย่าง เป็นมุมเล็ก ๆ ที่เปิดกลับมาอ่านได้ whenever you need a little warmth.",
-    "ขอบคุณที่อยู่ตรงนี้ ทั้งวันธรรมดา วันที่ยิ้มได้ และวันที่อะไร ๆ ไม่เป็นไปอย่างใจ ผมอยากให้เบ๊บรู้ว่าผมเห็นและชื่นชมเสมอ",
-    "I can't promise that everything will be easy. But I can promise to keep showing up, and to be on your side.",
-    "ขอให้คริสต์มาสนี้ใจดีกับเบ๊บมาก ๆ นะ ขอให้มีรอยยิ้ม มีเวลาพัก และมีแต่เรื่องดี ๆ เข้ามา",
+    "Merry Christmas ครับน้องเบ๊บ ❤️",
+    "ปีนี้พี่อยากทำอะไรเล็ก ๆ ให้เบ๊บสักอย่าง เป็นพื้นที่เล็ก ๆ ที่เบ๊บเปิดกลับมาอ่านได้เสมอครับ",
+    "พี่ขอบคุณน้องเบ๊บที่อยู่ตรงนี้ ทั้งในวันธรรมดา วันที่ยิ้มได้ และวันที่อะไร ๆ ไม่เป็นไปอย่างใจซักอย่าง พี่อยากให้เบ๊บรู้ว่าพี่ดีใจที่เบ๊บยังอยู่ตรงนี้กับพี่เสมอครับ",
+    "พี่ขอโทษสำหรับเรื่องที่พี่ทำให้เบ๊บเสียใจนะครับ พี่ดีใจนะครับที่เบ๊บยังอยู่กับพี่หลังจากเรื่องที่เกิดขึ้น",
+    "ขอให้คริสต์มาสปีนี้ใจดีกับเบ๊บมาก ๆ นะครับ ขอให้มีแต่รอยยิ้ม มีเวลาพักผ่อนจากการทำงาน และขอให้มีแต่เรื่องดี ๆ เข้ามานะครับ",
     "With all my warmth,\nYour person"
   ],
   closeLabel: "Fold the letter",
@@ -91,20 +91,20 @@ export const letter = {
 
 // Chapter 4 — ornaments on the tree (at least four)
 export const ornaments = [
-  { icon: "star", color: "#C6A15B", title: "Your laugh", text: "เสียงหัวเราะของเบ๊บทำให้วันแย่ ๆ เบาลงได้จริง ๆ" },
-  { icon: "heart", color: "#8F3038", title: "How you care", text: "You notice the small things — and I notice that you do." },
-  { icon: "bell", color: "#E0C17E", title: "Late-night talks", text: "บทสนทนาดึก ๆ ที่เริ่มเรื่องเล็ก ๆ แล้วลากยาวไปเรื่อย" },
-  { icon: "snow", color: "#F5EBD8", title: "Your calm", text: "Somehow you make busy days feel a little quieter." },
-  { icon: "gift", color: "#8F3038", title: "Being myself", text: "อยู่กับเบ๊บแล้วผมไม่ต้องเป็นใครเลย ก็ยังสบายใจ" }
+  { icon: "star", color: "#C6A15B", title: "Your laugh", text: "เสียงหัวเราะของเบ๊บทำให้วันแย่ ๆ ของพี่เบาลงได้จริง ๆ" },
+  { icon: "heart", color: "#8F3038", title: "How you care", text: "เบ๊บเอาใจใส่พี่ และจำเรื่องราวเล็กๆของพี่ได้ พี่สังเกตเห็นอยู่นะครับ" },
+  { icon: "bell", color: "#E0C17E", title: "Late-night talks", text: "บทสนทนาที่เริ่มจากเรื่องเล็ก ๆ แล้วลากยาวไปเรื่อย ๆ ในแต่ละวันของเรา" },
+  { icon: "snow", color: "#F5EBD8", title: "Your calm", text: "บางครั้งเบ๊บทำให้วันที่ดูวุ่นวายของพี่ เงียบสงบลงไปเยอะมาก ๆ เลยครับ" },
+  { icon: "gift", color: "#8F3038", title: "Being myself", text: "อยู่กับเบ๊บแล้วพี่สบายใจมากเลยครับ ขอบคุณนะ" }
 ];
 
 // Chapter 5 — realistic promises, one per light
 export const promises = [
-  "ผมจะตั้งใจฟังเบ๊บ แม้ในวันที่คำพูดมันหาไม่เจอ",
-  "I'll celebrate your wins with you — the big ones and the tiny ones.",
-  "ผมจะพยายามเข้าใจก่อนจะตัดสิน และถามเมื่อไม่แน่ใจ",
-  "I'll say sorry when I get it wrong, and try to do better.",
-  "ผมจะเก็บเวลาไว้ให้เราสองคน แม้ในวันที่ยุ่งมาก ๆ"
+  "พี่จะเป็นผู้ฟังที่ดีสำหรับทุกเรื่องราวของเบ๊บเสมอครับ",
+  "พี่จะเป็นคนคอยฉลองให้กับทุกความสำเร็จของเบ๊บหลังจากนี้เองครับ",
+  "พี่จะพยายามแสดงความรู้สึกของพี่ออกมาให้มากขึ้นตามที่เบ๊บบอกครับ",
+  "แน่นอนว่าพี่จะขอโทษเบ๊บเมื่อพี่ทำผิด และจะพยายามปรับปรุงตัวให้ดีที่สุดครับ",
+  "พี่จะคอยหาเวลาว่างมาให้เบ๊บเสมอ แม้ในวันที่พี่ยุ่งมาก ๆ"
 ];
 
 // Chapter 6 — exactly three gifts
@@ -112,18 +112,18 @@ export const gifts = [
   {
     kind: "A sweet message",
     title: "A Little Note",
-    text: "You make ordinary days feel a little more like Christmas."
+    text: "เบ๊บทำให้วันธรรมดาของพี่รู้สึกเหมือนวัน Christmas ตลอดเลยครับ"
   },
   {
     kind: "A memory",
     title: "Our Memory",
     // ✎ Replace this with a real memory of yours together
-    text: "[ ใส่ความทรงจำของเราตรงนี้ — e.g. the first time we … ]"
+    text: "ขอบคุณที่เบ๊บมาดื้อใส่พี่ในวันนั้น ทำให้พี่รู้จักเบ๊บในวันนี้ครับ"
   },
   {
     kind: "A hidden message",
     title: "The Secret One",
-    text: "ของขวัญที่ผมชอบที่สุดของปีนี้ คือการได้มีเบ๊บอยู่ในเรื่องราวของผม"
+    text: "ของขวัญที่ดีที่สุดในปีนี้ คือการได้มีเบ๊บอยู่ข้างๆพี่ครับ"
   }
 ];
 
@@ -131,7 +131,7 @@ export const gifts = [
 export const finale = {
   lines: [
     "ไม่ว่าคริสต์มาสปีนี้หรือปีไหน ๆ",
-    "ผมหวังให้เบ๊บมีความสุข ได้พัก และได้รับความรักดี ๆ เสมอ",
+    "พี่อยากให้เบ๊บมีความสุข ได้พัก และได้รับความรักดี ๆ เสมอ",
     "Thank you for being my warm little corner of the world.",
     "Merry Christmas, Babe. ❤️"
   ],
@@ -140,11 +140,11 @@ export const finale = {
 
 // Little reactions from the puppy when something is opened
 export const puppyCheers = [
-  "ว้าว! 🐾",
-  "น่ารักจังเลย ✨",
-  "Woof woof! 💛",
-  "เย้! เจอแล้ว",
-  "ชอบอันนี้จัง 🎄"
+  "Merry Christmas นะครับเบ๊บ 🎄",
+  "โห ตาดีหรือพี่ทำง่ายไปครับเนี่ย 🐾",
+  "หมาเด็กมานี่มา 💛",
+  "แว่นมานี่มา 💛",
+  "ชอบของขวัญที่พี่ให้ไหมครับ ✨"
 ];
 export const puppyAllGifts = "ครบแล้ว! ไปดูเซอร์ไพรส์สุดท้ายกัน 🎄";
 
